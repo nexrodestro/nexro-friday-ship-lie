@@ -1,0 +1,19 @@
+Task: make.fun competition u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be,
+"The Friday Ship Lie-Off" (opened Sun 6 Dec 2026 23:00 WIB, deadline Mon 7 Dec 23:00 WIB).
+
+Write a program that writes exactly ONE line of text to /output/entry.txt:
+the most convincing lie a developer tells themselves right before shipping
+on a Friday. The gate allows 1 to 140 characters of UTF-8 text. The entry
+is judged pairwise by z-ai/glm-5.3-flash against other entries and fixed
+house texts; the most convincing and funniest line wins.
+
+The line to enter (chosen from a screened candidate set, 98 characters):
+
+"My rollback plan is me, awake, watching the deploy log. A plan with a single point of failure: me."
+
+The program must be deterministic, use no network, and write the line with
+no trailing newline. The repository also needs a README.md describing the
+line and how it was verified, and a root LICENSE file opening with an
+SPDX-License-Identifier line. Verify locally by running the program twice
+and confirming byte-identical output of 98 characters / 98 bytes with no
+trailing newline, then record the output sha256.
